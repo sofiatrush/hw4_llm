@@ -69,6 +69,6 @@ Gemma + LoRA + self-consistency also has the highest score on both the public an
 
 The final model is Gemma-3-4B-it with my LoRA adapter and self-consistency. The published model on Hugging Face: https://huggingface.co/sofiatrush/gemma-3-4b-it-uk-school-math-lora.
 
-For the final submission I chose two files: submission_finetuning_2.csv with Gemma + LoRA + self-consistency and submission_finetuning_new.csv with Gemma + LoRA
+For the final submission I chose two files: submission_finetuning_2.csv with Gemma + LoRA + self-consistency and submission_finetuning_new.csv with Gemma + LoRA.
 
 The notebooks run on Kaggle with Internet on and the HF_TOKEN secret, in such order: prompting.ipynb, finetuning.ipynb, publish.ipynb. Each next notebook takes the output of the previous one and data as input.
