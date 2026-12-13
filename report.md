@@ -29,7 +29,7 @@ For the final answer to a problem, the code takes the answer written by the mode
 
 In this part I fine-tuned Gemma-3-4B-it. As a teacher I used Qwen3-4B without thinking mode, with the same CoT prompt. It solved 95.9% of the 1,207 problems. I kept only the solutions with a correct final answer, 1,158 examples, and replaced their last line with the canonical answer, so the model also learns the format.
 
-Then I trained a LoRA adapter for Gemma with Unsloth: 4-bit base model, only the language layers, r=16, alpha=16, no dropout. I trained for 2 epochs with small learning rate, linear schedule with 5% warmup, batch size 4 with gradient accumulation 4, AdamW 8-bit and weight decay 0.01. The loss was computed only on the model answer. Training took about 10 minutes on one T4, and the loss fell from 0.60 to 0.06. After the error analysis I also added self-consistency, to see if it would improve the model and make the answers more accurate.
+Then I trained a LoRA adapter for Gemma with Unsloth: 4-bit base model, only the language layers, r=16, alpha=16, no dropout. I trained for 2 epochs with small learning rate, linear schedule with 5% warmup, batch size 4 with gradient accumulation 4, AdamW 8-bit and weight decay 0.01. The loss was computed only on the model answer and it fell from 0.60 to 0.06. After the error analysis I also added self-consistency, to see if it would improve the model and make the answers more accurate.
 
 ## Results
 
